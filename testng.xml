@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Test Suit">
+    <test name="Positive test groups">
+        <groups>
+            <run>
+                <include name="positive" />
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.ExtendedCheckList"/>
+            <class name="org.example.CheckList"/>
+            <class name="MyFirstUnitTests" />
+        </classes>
+    </test>
+    <test name="Negative test group">
+        <groups>
+            <run>
+                <include name="negative" />
+            </run>
+        </groups>
+        <classes>
+            <class name="MyFirstUnitTests" />
+            <class name="org.example.ExtendedCheckList" />
+        </classes>
+    </test>
+</suite>
