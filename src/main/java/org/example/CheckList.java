@@ -6,8 +6,8 @@ public class CheckList {
     int id;
     String name;
     String description;
-    int curentRunStep;
-    int curentExteptedStep;
+    public int curentRunStep;
+    public int curentExteptedStep;
     ArrayList<Steps> runSteps = new ArrayList();
     ArrayList<Steps> exteptedSteps = new ArrayList();
 
@@ -33,14 +33,14 @@ public class CheckList {
 
     public void removeRunStep() {
         if (curentRunStep > 0) {
-            runSteps.remove(curentRunStep);
+            runSteps.remove(curentRunStep-1);
             curentRunStep--;
         }
     }
 
     public void removeExteptedStep() {
-        if (curentExteptedStep > 0 ) {
-            exteptedSteps.remove(curentExteptedStep);
+        if (curentExteptedStep > 0) {
+            exteptedSteps.remove(curentExteptedStep-1);
             curentRunStep--;
         }
     }
